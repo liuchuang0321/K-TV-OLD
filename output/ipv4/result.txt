@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-22 21:35:01,http:///ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226016/index.m3u8
+2026-12-23 05:48:38,http:///ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226016/index.m3u8
 
 ,#genre#
 
@@ -124,7 +124,6 @@ CCTV-17,http:///ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225765/index.m3u8
 
 ☘️福建频道,#genre#
 厦门卫视,http://e2.woc.iiiya.cn:28888/rtp/239.61.2.11:8060
-福建综合,http://8.138.7.223/tv/fjtv1.php?id=fjzh
 
 ☘️海南频道,#genre#
 
